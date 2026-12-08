@@ -1,7 +1,6 @@
-# Laboratório Digital — Objetos Virtuais de Aprendizagem para o Curso Técnico em Informática — Objetos Virtuais de Aprendizagem para o Curso Técnico em Informática
+# Laboratório Digital — Objetos Virtuais de Aprendizagem para os cursos de informática
 
-Portal índice dos 30 Objetos Virtuais de Aprendizagem (OVAs) desenvolvidos para o Curso
-Técnico em Informática Integrado ao Ensino Médio do Instituto Federal do Paraná (IFPR),
+Portal índice dos 30 Objetos Virtuais de Aprendizagem (OVAs) desenvolvidos para uso em todos os cursos de informática do Instituto Federal do Paraná (IFPR),
 Campus Assis Chateaubriand.
 
 **Versão publicada:** https://portal-ovas-informatica-ifpr.vercel.app
@@ -51,4 +50,4 @@ npm run preview
 - **Ano:** 2026
 - **Conteúdo:** Creative Commons CC BY-NC-SA 4.0
 - **Código:** MIT (ver [LICENSE](LICENSE))
-- **Contexto:** RSC III — Resolução CONSUP/IFPR nº 63/2022, item 20-n
+- **Contexto:** Produção didático-tecnológica individual

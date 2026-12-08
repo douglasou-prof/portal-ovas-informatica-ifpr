@@ -46,7 +46,7 @@ export default function App() {
           <div className="min-w-0 flex-1">
             <p className="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-[0.14em] text-brand-600">
               <GraduationCap size={13} aria-hidden="true" />
-              IFPR · Curso Técnico em Informática
+              IFPR · Cursos de Informática
             </p>
             <h1 className="truncate text-base font-extrabold leading-tight text-slate-900 sm:text-lg">
               {portal.titulo} — OVAs
@@ -222,7 +222,7 @@ export default function App() {
             <h2 className="mt-3 text-2xl font-black text-slate-900">Sobre este laboratório digital</h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
               Este portal reúne produções didático-tecnológicas individuais desenvolvidas como Objetos Virtuais
-              de Aprendizagem (OVAs) para o Curso Técnico em Informática Integrado ao Ensino Médio do IFPR. Cada
+              de Aprendizagem (OVAs) para o Cursos de Informática do IFPR do IFPR. Cada
               OVA é um repositório e uma aplicação independente, com código aberto, que pode ser usado em sala de
               aula, em atividades extraclasse ou como material de estudo.
             </p>
@@ -243,7 +243,7 @@ export default function App() {
                   <Calendar size={14} aria-hidden="true" /> {portal.ano}
                 </dd>
                 <dd className="text-sm text-slate-600">
-                  RSC III — Resolução CONSUP/IFPR nº 63/2022, item 20-n
+                  Produção didático-tecnológica individual
                 </dd>
               </div>
               <div className="rounded-2xl bg-white/80 p-4">
@@ -253,8 +253,8 @@ export default function App() {
               </div>
               <div className="rounded-2xl bg-white/80 p-4">
                 <dt className="text-[11px] font-bold uppercase tracking-wide text-slate-500">Público-alvo</dt>
-                <dd className="mt-1 font-extrabold text-slate-900">Estudantes de 14 a 17 anos</dd>
-                <dd className="text-sm text-slate-600">Ensino Médio Técnico — Informática</dd>
+                <dd className="mt-1 font-extrabold text-slate-900">Estudantes de informática</dd>
+                <dd className="text-sm text-slate-600">Cursos de informática do IFPR</dd>
               </div>
             </dl>
 
