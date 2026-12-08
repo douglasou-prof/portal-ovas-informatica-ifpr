@@ -414,4 +414,17 @@ export const OVAS: Ova[] = [
     url: "https://ova-30-pixels-visao-computacional.vercel.app",
     repo: "https://github.com/douglasou-prof/ova-30-pixels-visao-computacional",
   },
+  {
+    numero: 31,
+    slug: "ova-31-pacote-camadas-3d",
+    titulo: "Viagem do Pacote — Camadas da Rede em 3D",
+    tituloCurto: "Viagem do Pacote",
+    subtitulo: "Acompanhe a mensagem descendo e subindo as camadas da rede, com animação 3D.",
+    disciplina: "Redes de Computadores",
+    categoria: "Redes",
+    bloco: "C — Redes de Computadores",
+    descricao: "Animação 3D em que o estudante acompanha uma mensagem sendo encapsulada nas camadas de aplicação, transporte, rede e enlace, atravessando um roteador e sendo desencapsulada no destino.",
+    url: "https://ova-31-pacote-camadas-3d.vercel.app",
+    repo: "https://github.com/douglasou-prof/ova-31-pacote-camadas-3d",
+  },
 ]
