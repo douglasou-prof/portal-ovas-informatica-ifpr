@@ -1,8 +1,10 @@
+import { OVAS } from './data/ovas'
+
 export const portal = {
   titulo: 'Laboratório Digital',
   subtitulo: 'Objetos Virtuais de Aprendizagem para os cursos de informática',
   descricao:
-    'Coleção de 30 micro-aplicações web interativas desenvolvidas para uso em todos os cursos de informática do IFPR, Campus Assis Chateaubriand.',
+    `Coleção de ${OVAS.length} micro-aplicações web interativas desenvolvidas para uso em todos os cursos de informática do IFPR, Campus Assis Chateaubriand.`,
   autor: {
     nome: "Douglas Barbosa Sousa",
     cargo: "Docente EBTT",

@@ -75,7 +75,7 @@ export default function App() {
 
           <div className="mt-6 grid max-w-2xl grid-cols-3 gap-2 text-center sm:gap-3">
             <div className="rounded-2xl bg-brand-50 px-3 py-3">
-              <p className="text-2xl font-black text-brand-700">38</p>
+              <p className="text-2xl font-black text-brand-700">{OVAS.length}</p>
               <p className="text-[11px] font-bold uppercase tracking-wide text-brand-700/70">OVAs publicados</p>
             </div>
             <div className="rounded-2xl bg-fuchsia-50 px-3 py-3">
