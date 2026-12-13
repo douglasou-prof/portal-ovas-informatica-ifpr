@@ -505,4 +505,17 @@ export const OVAS: Ova[] = [
     url: "https://ova-37-diagnostico-rede.vercel.app",
     repo: "https://github.com/douglasou-prof/ova-37-diagnostico-rede",
   },
+  {
+    numero: 38,
+    slug: "ova-38-techlab-pc",
+    titulo: "Bancada TechLab — Monte, ligue e diagnostique o PC",
+    tituloCurto: "Bancada TechLab",
+    subtitulo: "Monte o PC peça por peça, passe pelo POST e pela BIOS e resolva ordens de serviço de diagnóstico.",
+    disciplina: "Manutenção e Arquitetura de Computadores",
+    categoria: "Manutenção de Computadores",
+    bloco: "B — Manutenção e Arquitetura de Computadores",
+    descricao: "Simulador integrador com bancada de montagem e validação de compatibilidade (soquete, geração de memória, potência da fonte e ordem lógica), POST com bipes, configuração de BIOS/UEFI (boot, XMP/EXPO, Secure Boot e ventoinha) e oficina com dez ordens de serviço de diagnóstico, inspeções, dicas escalonadas e animações do reparo.",
+    url: "https://ova-38-techlab-pc.vercel.app",
+    repo: "https://github.com/douglasou-prof/ova-38-techlab-pc",
+  },
 ]
