@@ -9,14 +9,18 @@ import {
   LayoutGrid,
   MapPin,
   Search,
+  Quote,
   Sparkles,
   User,
   X,
+  Check,
+  Copy,
 } from 'lucide-react'
 import { GitHubIcon } from './components/ui'
 import { OvaModal } from './components/OvaModal'
 import { CATEGORIAS, OVAS, type Ova } from './data/ovas'
-import { portal } from './portal.config'
+import { portal, referenciaColecao } from './portal.config'
+import { dataDeHoje } from './utils/datas'
 
 export default function App() {
   const [busca, setBusca] = useState('')
@@ -34,6 +38,22 @@ export default function App() {
       return texto.includes(termo)
     })
   }, [busca, categoria])
+
+  const copiarReferencia = async () => {
+    const texto = referenciaColecao()
+    try {
+      await navigator.clipboard.writeText(texto)
+    } catch {
+      const area = document.createElement('textarea')
+      area.value = texto
+      document.body.appendChild(area)
+      area.select()
+      document.execCommand('copy')
+      document.body.removeChild(area)
+    }
+    setCopiado(true)
+    window.setTimeout(() => setCopiado(false), 2000)
+  }
 
   const limpar = () => {
     setBusca('')
@@ -282,6 +302,36 @@ export default function App() {
           </div>
         </section>
 
+        <section id="como-citar" className="mt-6 scroll-mt-24">
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+            <span className="chip bg-slate-900 text-white">
+              <Quote size={14} aria-hidden="true" /> Como citar
+            </span>
+            <h2 className="mt-3 text-2xl font-black text-slate-900">Como citar este laboratório</h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
+              Referência da coleção completa, no padrão ABNT. A data de acesso é preenchida no seu navegador, no dia
+              da consulta; para citar um OVA específico, abra o cartão dele em “Sobre este OVA”.
+            </p>
+            <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <p className="text-sm leading-relaxed text-slate-800">{referenciaColecao()}</p>
+            </div>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={copiarReferencia}
+                className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-sm font-extrabold transition ${
+                  copiado
+                    ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
+                    : 'border-slate-300 bg-white text-slate-800 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700'
+                }`}
+              >
+                {copiado ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
+                {copiado ? 'Referência copiada' : 'Copiar referência da coleção'}
+              </button>
+              <span className="text-xs text-slate-500">Acesso em {dataDeHoje()}</span>
+            </div>
+          </div>
+        </section>
       </main>
 
       <OvaModal ova={ovaSelecionado} onClose={() => setOvaSelecionado(null)} />
