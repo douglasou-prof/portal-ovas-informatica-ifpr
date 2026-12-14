@@ -5,6 +5,7 @@ import {
   ExternalLink,
   Filter,
   GraduationCap,
+  Info,
   LayoutGrid,
   MapPin,
   Search,
@@ -13,12 +14,15 @@ import {
   X,
 } from 'lucide-react'
 import { GitHubIcon } from './components/ui'
-import { CATEGORIAS, OVAS } from './data/ovas'
+import { OvaModal } from './components/OvaModal'
+import { CATEGORIAS, OVAS, type Ova } from './data/ovas'
 import { portal } from './portal.config'
 
 export default function App() {
   const [busca, setBusca] = useState('')
   const [categoria, setCategoria] = useState<(typeof CATEGORIAS)[number]>('Todos')
+  const [ovaSelecionado, setOvaSelecionado] = useState<Ova | null>(null)
+  const [copiado, setCopiado] = useState(false)
 
   const filtrados = useMemo(() => {
     const termo = busca.trim().toLowerCase()
@@ -198,6 +202,15 @@ export default function App() {
                     >
                       Abrir OVA <ExternalLink size={13} aria-hidden="true" />
                     </a>
+                    <button
+                      type="button"
+                      onClick={() => setOvaSelecionado(ova)}
+                      aria-label={`Sobre o OVA ${ova.numero}: ${ova.tituloCurto}`}
+                      title="Sobre este OVA"
+                      className="inline-flex items-center justify-center rounded-xl border border-slate-200 px-3 py-2 text-slate-600 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
+                    >
+                      <Info size={16} aria-hidden="true" />
+                    </button>
                     <a
                       href={ova.repo}
                       target="_blank"
@@ -268,7 +281,10 @@ export default function App() {
             </a>
           </div>
         </section>
+
       </main>
+
+      <OvaModal ova={ovaSelecionado} onClose={() => setOvaSelecionado(null)} />
 
       <footer className="sticky bottom-0 z-20 border-t border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 px-4 py-3 text-[11px] text-slate-600 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:text-xs">
