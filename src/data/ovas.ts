@@ -594,7 +594,7 @@ export const OVAS: Ova[] = [
     disciplina: "Algoritmos e Lógica de Programação",
     categoria: "Algoritmos",
     bloco: "A — Algoritmos e Lógica de Programação",
-    descricao: "Ambiente de depuração com interpretador de pseudocódigo em português: o estudante prevê a saída de um laço com acumulador, confere caso a caso, acompanha a memória linha por linha e investiga quatro defeitos clássicos (acumulador não inicializado, condição invertida, laço sem incremento e índice fora do vetor), apontando a linha, escolhendo a causa e validando a correção com testes.",
+    descricao: "Ambiente de depuração com interpretador de pseudocódigo em português: o estudante prevê a saída de um laço com acumulador, confere caso a caso, acompanha a memória linha por linha e investiga quatro defeitos clássicos (acumulador não inicializado, condição invertida, laço sem incremento e índice fora do vetor), apontando a linha, escolhendo a causa e validando a correção com testes. O progresso fica salvo no próprio navegador e pode ser exportado como ficha JSON; o painel do professor importa as fichas, filtra por turma, mostra indicadores e a resolução de cada bug e gera CSV sem dados pessoais.",
     dataPublicacao: "2026-12-15",
     url: "https://algoforge-six.vercel.app",
     repo: "https://github.com/douglasou-prof/algoforge",
