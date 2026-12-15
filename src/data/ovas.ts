@@ -571,4 +571,18 @@ export const OVAS: Ova[] = [
     url: "https://ova-39-sql-detective-normalizer.vercel.app",
     repo: "https://github.com/douglasou-prof/ova-39-sql-detective-normalizer",
   },
+  {
+    numero: 40,
+    slug: "ova-40-chronocompute",
+    titulo: "ChronoCompute — Museu Interativo das Gerações",
+    tituloCurto: "ChronoCompute",
+    subtitulo: "Restaure seis máquinas históricas e descubra como cada geração mudou o computador.",
+    disciplina: "Manutenção e Arquitetura de Computadores",
+    categoria: "Manutenção de Computadores",
+    bloco: "B — Manutenção e Arquitetura de Computadores",
+    descricao: "Museu virtual em linha do tempo em que o estudante restaura seis eras da computação — cartões perfurados do tear de Jacquard e da Máquina Analítica, válvulas do ENIAC, transistores, circuitos integrados, microprocessador com o Altair e era atual — marcando furos em cartões, trocando componentes queimados e montando o micro, com Caderno do Curador em cada era, relatório de 600 pontos, código de restauração para levar o progresso entre computadores e painel do professor com exportação em CSV.",
+    dataPublicacao: "2026-12-15",
+    url: "https://ova-40-chronocompute.vercel.app",
+    repo: "https://github.com/douglasou-prof/ova-40-chronocompute",
+  },
 ]
