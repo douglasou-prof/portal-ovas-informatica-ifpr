@@ -1,13 +1,13 @@
 # Laboratório Digital — Objetos Virtuais de Aprendizagem para os cursos de informática
 
-Portal índice dos 40 Objetos Virtuais de Aprendizagem (OVAs) desenvolvidos para uso em todos os cursos de informática do Instituto Federal do Paraná (IFPR),
+Portal índice dos 41 Objetos Virtuais de Aprendizagem (OVAs) desenvolvidos para uso em todos os cursos de informática do Instituto Federal do Paraná (IFPR),
 Campus Assis Chateaubriand.
 
 **Versão publicada:** https://portal-ovas-informatica-ifpr.vercel.app
 
 ## O que é este projeto
 
-Página institucional responsiva que reúne, em um único endereço, os 40 OVAs publicados,
+Página institucional responsiva que reúne, em um único endereço, os 41 OVAs publicados,
 com busca por palavra-chave, filtro por disciplina e links diretos para cada aplicação e
 seu repositório no GitHub. Cada OVA é uma micro-aplicação independente, 100% client-side,
 com sua própria URL de produção.
@@ -18,7 +18,7 @@ com sua própria URL de produção.
 - Barra de busca por título, descrição ou disciplina.
 - Filtros por área: Algoritmos, Manutenção de Computadores, Redes, Banco de Dados,
   Sistemas Operacionais, IA/3D e Desenvolvimento/Engenharia de Software.
-- 40 cartões com número, título, disciplina, descrição pedagógica, link para o OVA
+- 41 cartões com número, título, disciplina, descrição pedagógica, link para o OVA
   publicado e link para o repositório no GitHub.
 - Seção de autoria e finalidade educacional.
 

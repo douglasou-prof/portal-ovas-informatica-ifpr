@@ -585,4 +585,18 @@ export const OVAS: Ova[] = [
     url: "https://ova-40-chronocompute.vercel.app",
     repo: "https://github.com/douglasou-prof/ova-40-chronocompute",
   },
+  {
+    numero: 41,
+    slug: "ova-41-algoforge",
+    titulo: "AlgoForge — Fábrica de Lógica e Depuração",
+    tituloCurto: "AlgoForge",
+    subtitulo: "Preveja a saída, acompanhe o passo a passo e cace bugs em pseudocódigo.",
+    disciplina: "Algoritmos e Lógica de Programação",
+    categoria: "Algoritmos",
+    bloco: "A — Algoritmos e Lógica de Programação",
+    descricao: "Ambiente de depuração com interpretador de pseudocódigo em português: o estudante prevê a saída de um laço com acumulador, confere caso a caso, acompanha a memória linha por linha e investiga quatro defeitos clássicos (acumulador não inicializado, condição invertida, laço sem incremento e índice fora do vetor), apontando a linha, escolhendo a causa e validando a correção com testes.",
+    dataPublicacao: "2026-12-15",
+    url: "https://algoforge-six.vercel.app",
+    repo: "https://github.com/douglasou-prof/algoforge",
+  },
 ]
