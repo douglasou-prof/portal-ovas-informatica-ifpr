@@ -557,4 +557,18 @@ export const OVAS: Ova[] = [
     url: "https://ova-38-techlab-pc.vercel.app",
     repo: "https://github.com/douglasou-prof/ova-38-techlab-pc",
   },
+  {
+    numero: 39,
+    slug: "ova-39-sql-detective-normalizer",
+    titulo: "Detetive SQL & Laboratório de Normalização",
+    tituloCurto: "Detetive SQL",
+    subtitulo: "Investigue casos com SQL de verdade e normalize planilhas até a 3ª Forma Normal.",
+    disciplina: "Banco de Dados",
+    categoria: "Banco de Dados",
+    bloco: "D — Banco de Dados",
+    descricao: "Ambiente investigativo com oito casos de auditoria do almoxarifado resolvidos por consultas SQL executadas em SQLite no navegador (projeção, filtro, junção, agrupamento e ordenação), laboratório visual que decompõe três planilhas até a 1FN, 2FN e 3FN com validação instantânea de PKs, FKs e junção sem perda, pontuação por eficiência, medalhas e ficha OVA39 para o ranking Top 10 da turma.",
+    dataPublicacao: "2026-12-14",
+    url: "https://ova-39-sql-detective-normalizer.vercel.app",
+    repo: "https://github.com/douglasou-prof/ova-39-sql-detective-normalizer",
+  },
 ]
